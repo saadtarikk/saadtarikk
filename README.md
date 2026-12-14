@@ -12,13 +12,6 @@ Full stack developer in Glasgow. I build and run live web products, and I use Cl
 
 ### About the code here
 
-Most of my recent code is in private repos because it's client or product work. I'm happy to walk through any of it on a call.
-
-Public repos worth a look:
-
-- **[ai-content-qa-gates](https://github.com/saadtarikk/ai-content-qa-gates)**: the checks I run on AI-written content before it goes live. Python, standard library only.
-- **[cabintube](https://github.com/saadtarikk/cabintube)**: a personal YouTube player built for a car's web browser. TypeScript, Vite, Docker, Playwright.
-
-### Stack
+Most of my recent code is in private repos because it's client or product work. I'm happy to walk through any of it on a call
 
 TypeScript, JavaScript, Python, PHP, SQL · Astro, React, Next.js, WordPress · Cloudflare Pages and Workers, D1, PostgreSQL · Stripe, Resend · Playwright, Vitest, pytest · Claude Code, MCP, sub-agents
